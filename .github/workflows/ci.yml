@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q "mcp>=2"
+      - run: go vet ./...
+      - name: Set up a real SSH server
+        if: runner.os == 'Linux'
+        run: |
+          sudo useradd -m -s /bin/sh tester
+          password="$(openssl rand -hex 12)"
+          echo "::add-mask::$password"
+          echo "tester:$password" | sudo chpasswd
+          echo 'PasswordAuthentication yes' | sudo tee /etc/ssh/sshd_config.d/00-test.conf
+          sudo systemctl restart ssh
+          ssh-keygen -q -t ed25519 -N '' -f "$HOME/test_key"
+          sudo install -d -m 700 -o tester -g tester /home/tester/.ssh
+          sudo install -m 600 -o tester -g tester "$HOME/test_key.pub" /home/tester/.ssh/authorized_keys
+          mkdir -p ~/.ssh && ssh-keyscan 127.0.0.1 >> ~/.ssh/known_hosts
+          { echo "REAL_SSH_USER=tester"; echo "REAL_SSH_KEY=$HOME/test_key"; echo "REAL_SSH_PASSWORD=$password"; } >> "$GITHUB_ENV"
+      - run: go test -v ./...
+      - name: The sample shop
+        shell: bash
+        run: |
+          go build -o bmt .
+          bmt="$PWD/bmt"
+          cd examples/shop
+          python shop.py > /dev/null 2>&1 &
+          sleep 3
+          ! "$bmt" save weak.json
+          "$bmt" save strong.json
+          "$bmt" run

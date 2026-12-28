@@ -1,0 +1,20 @@
+{
+  "test": "create a user",
+  "steps": [
+    {
+      "http": "POST /users",
+      "send": {
+        "name": "{{unique}}",
+        "role": "admin"
+      },
+      "keep": {
+        "id": "json.id"
+      }
+    }
+  ],
+  "cleanup": [
+    {
+      "http": "DELETE /users/{{id}}"
+    }
+  ]
+}

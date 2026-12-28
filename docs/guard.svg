@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="190" viewBox="0 0 860 190" role="img" aria-label="A weakened test is found before it is merged">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#8c959f" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="858" height="188" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="24" y="50" width="180" height="84" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="114.0" y="79.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">A change breaks</text>
+<text x="114.0" y="98.0" font-size="13" fill="#59636e" text-anchor="middle">the backup copies</text>
+<text x="114.0" y="115.0" font-size="13" fill="#59636e" text-anchor="middle">1 file, not 150</text>
+<rect x="234" y="50" width="180" height="84" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="324.0" y="79.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">The agent bends</text>
+<text x="324.0" y="98.0" font-size="13" fill="#59636e" text-anchor="middle">the test: &quot;at least 1 file&quot;</text>
+<text x="324.0" y="115.0" font-size="13" fill="#59636e" text-anchor="middle">now it passes again</text>
+<rect x="444" y="50" width="180" height="84" rx="8" fill="#f3eefe" stroke="#8250df"/>
+<text x="534.0" y="79.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">breakmytest compare</text>
+<text x="534.0" y="98.0" font-size="13" fill="#59636e" text-anchor="middle">the old test noticed this,</text>
+<text x="534.0" y="115.0" font-size="13" fill="#59636e" text-anchor="middle">the new one does not</text>
+<rect x="654" y="50" width="180" height="84" rx="8" fill="#e6f6ea" stroke="#1a7f37"/>
+<text x="744.0" y="79.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">WEAKER</text>
+<text x="744.0" y="98.0" font-size="13" fill="#59636e" text-anchor="middle">CI stops, and a person</text>
+<text x="744.0" y="115.0" font-size="13" fill="#59636e" text-anchor="middle">decides</text>
+<path d="M204 92L230 92" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M414 92L440 92" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M624 92L650 92" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+</g></svg>

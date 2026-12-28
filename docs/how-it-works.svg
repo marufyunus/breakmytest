@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" role="img" aria-label="A test is saved only if it notices wrong answers">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#8c959f" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="858" height="268" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="24" y="40" width="190" height="72" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="119.0" y="72.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">1. Use the software</text>
+<text x="119.0" y="91.0" font-size="13" fill="#59636e" text-anchor="middle">create a user</text>
+<rect x="244" y="40" width="190" height="72" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="339.0" y="72.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">2. Remember the answer</text>
+<text x="339.0" y="91.0" font-size="13" fill="#59636e" text-anchor="middle">name Ann, role admin</text>
+<rect x="464" y="40" width="190" height="72" rx="8" fill="#f3eefe" stroke="#8250df"/>
+<text x="559.0" y="72.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">3. Break the answer</text>
+<text x="559.0" y="91.0" font-size="13" fill="#59636e" text-anchor="middle">role guest, name empty ...</text>
+<path d="M214 76L240 76" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M434 76L460 76" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="559" y="142" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Does the test notice?</text>
+<path d="M559 112L559 126" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M559 152L559 172L440 172L440 186" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M559 172L730 172L730 186" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="345" y="190" width="190" height="56" rx="8" fill="#e6f6ea" stroke="#1a7f37"/>
+<text x="440.0" y="214.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Yes: saved</text>
+<text x="440.0" y="233.0" font-size="13" fill="#59636e" text-anchor="middle">runs without AI from now on</text>
+<rect x="635" y="190" width="190" height="56" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="730.0" y="214.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">No: sent back</text>
+<text x="730.0" y="233.0" font-size="13" fill="#59636e" text-anchor="middle">with what it misses</text>
+<path d="M825 218L844 218L844 20L339 20L339 36" fill="none" stroke="#8c959f" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="4 4"/>
+</g></svg>
