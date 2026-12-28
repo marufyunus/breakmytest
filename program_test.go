@@ -130,7 +130,7 @@ func newDesk(t *testing.T, more map[string]any) *desk {
 	t.Cleanup(web.Close)
 	me, _ := os.Executable()
 	d := &desk{t, t.TempDir(), s, web.URL, me}
-	c := map[string]any{"url": web.URL, "allow": map[string]any{"commands": []string{fmt.Sprintf("%q as-program", me)}, "urls": []string{}}}
+	c := map[string]any{"url": web.URL, "allow": map[string]any{"commands": []string{`"` + me + `" as-program`}, "urls": []string{}}}
 	for k, v := range more {
 		c[k] = v
 	}
