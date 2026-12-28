@@ -181,7 +181,7 @@ func (s *session) do(ctx context.Context, step Step) (map[string]any, error) {
 	if err != nil {
 		return nil, err
 	}
-	if has(out, "no_answer") && ctx.Err() == context.DeadlineExceeded {
+	if ctx.Err() == context.DeadlineExceeded { // on Windows, a stopped program still has an exit code
 		out = map[string]any{"no_answer": fmt.Sprintf("nothing within %d seconds", limit)}
 	}
 	s.hide(out)
